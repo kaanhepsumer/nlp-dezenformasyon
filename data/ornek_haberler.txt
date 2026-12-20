@@ -1,0 +1,8 @@
+ÖRNEK 1 — DEZENFORMASYON (etiket=1, model %86 sahte dedi):
+
+Okullar açılınca bütün öğrencilere PCR testi yapılacak. Okullar açıldığında her öğrenciye PCR testi yapılacağı iddiası resmi bir açıklamaya dayanmıyor. Milli Eğitim Bakanlığı ya da Sağlık Bakanlığı'nın böyle bir duyurusu yok.
+
+
+ÖRNEK 2 — GERÇEK (etiket=0, model %8 sahte dedi):
+
+TFF Fair Play ödülleri. TFF, Fair Play'i teşvik etmek ve ödüllendirmek amacıyla başlatılan ve sezon boyu sürecek ödüllerin ikincisini belirlemek üzere toplanan Fair Play Sosyal Sorumluluk Kurulu; futbolcu, teknik direktör, başkan-yönetici ve taraftar olmak üzere 5 kategoride seçimlerini yaptı. Ödül sahipleri ve gerekçeleri: Fair Play Ödülü Trabzonspor — örnek sosyal sorumluluk projesine imza atması, Bartın'da yaşanan maden kazasında hayatını kaybeden 41 işçinin ailesine destek olmak amacıyla yardım kampanyası başlatıp Uğurcan'ın eldivenlerini artırmayla satışa çıkarması. Fair Play Teknik Direktör Ödülü Rıza Çalımbay (Sivasspor), Fair Play Futbolcu Ödülü Onur Bulut (Kayserispor), Fair Play Başkan-Yönetici Ödülü Faruk Koca (MKE Ankaragücü), Fair Play Taraftar Ödülü Antalyaspor.
