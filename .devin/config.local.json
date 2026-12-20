@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(python)",
+      "Exec(curl)",
+      "Exec(cat)",
+      "Exec(mkdir)",
+      "Exec(ls)",
+      "Exec(git status)",
+      "Exec(git init)"
+    ]
+  }
+}
